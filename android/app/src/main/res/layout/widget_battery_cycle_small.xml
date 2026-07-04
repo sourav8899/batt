@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:background="@drawable/widget_background">
+
+    <!-- Refresh button on the right -->
+    <ImageView
+        android:id="@+id/widget_small_refresh_btn"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:src="@android:drawable/stat_notify_sync"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Refresh"
+        android:alpha="0.5"
+        android:padding="2dp" />
+
+    <!-- Content on the left -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@id/widget_small_refresh_btn"
+        android:layout_marginEnd="8dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/widget_small_cycle_count"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/widget_text_primary"
+            android:fontFamily="sans-serif-medium" />
+
+        <TextView
+            android:id="@+id/widget_small_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" cycles"
+            android:textSize="13sp"
+            android:textColor="@color/widget_text_secondary"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginStart="6dp" />
+
+    </LinearLayout>
+
+</RelativeLayout>
