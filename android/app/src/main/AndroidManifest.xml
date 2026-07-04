@@ -36,14 +36,24 @@
             android:exported="true">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-                <action android:name="android.intent.action.POWER_CONNECTED" />
-                <action android:name="android.intent.action.POWER_DISCONNECTED" />
-                <action android:name="android.intent.action.BATTERY_LOW" />
-                <action android:name="android.intent.action.BATTERY_OKAY" />
+                <action android:name="com.example.flutter_batt.ACTION_REFRESH_WIDGET" />
             </intent-filter>
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/battery_cycle_widget_info" />
+        </receiver>
+
+        <!-- Battery Cycle Widget (Small 1×1) -->
+        <receiver
+            android:name=".BatteryCycleWidgetSmall"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.example.flutter_batt.ACTION_REFRESH_WIDGET_SMALL" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/battery_cycle_widget_small_info" />
         </receiver>
 
         <!-- Battery Monitor Service -->

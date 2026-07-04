@@ -82,10 +82,11 @@ class BatteryMonitorService : Service() {
                 val prefs = getSharedPreferences("HomeWidgetPreferences", MODE_PRIVATE)
                 prefs.edit().putInt("cycle_count", cycleCount).apply()
 
-                // Update widget only when cycle count changes (avoids unnecessary updates)
+                // Update widgets only when cycle count changes (avoids unnecessary updates)
                 if (cycleCount != lastCycleCount) {
                     lastCycleCount = cycleCount
                     BatteryCycleWidget.updateAllWidgets(applicationContext)
+                    BatteryCycleWidgetSmall.updateAllWidgets(applicationContext)
                 }
 
                 // Update notification with current info

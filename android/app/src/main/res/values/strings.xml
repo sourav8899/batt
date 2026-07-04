@@ -2,4 +2,5 @@
 <resources>
     <string name="app_name">Batt</string>
     <string name="widget_description">Shows battery charge cycle count</string>
+    <string name="widget_small_description">Compact battery cycle count</string>
 </resources>
